@@ -1,0 +1,24 @@
+{
+ "versione": 1,
+ "app": {
+  "nome": "1.0.0",
+  "build": 1,
+  "novita": [
+   "Prima versione"
+  ],
+  "apk": {
+   "arm64-v8a": {
+    "link": "https://github.com/sinelatwork/fidelly-dati/releases/download/v1.0.0/fidelly-1.0.0-arm64-v8a.apk",
+    "byte": 36726974
+   },
+   "armeabi-v7a": {
+    "link": "https://github.com/sinelatwork/fidelly-dati/releases/download/v1.0.0/fidelly-1.0.0-armeabi-v7a.apk",
+    "byte": 33268532
+   }
+  }
+ },
+ "catene": {
+  "numero": 1,
+  "minimo": 1
+ }
+}

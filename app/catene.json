@@ -1,0 +1,778 @@
+{
+  "versione": 1,
+  "numero": 1,
+  "catene": [
+    {
+      "id": "conad",
+      "nome": "Conad",
+      "tipo": "supermercato",
+      "parole": ["conad"],
+      "pagina": "https://www.conad.it/ricerca-negozi",
+      "riserva": "https://www.promoqui.it/volantino/conad",
+      "regole": {
+        "elencoNegozi": [
+          {"link": "https://www.conad.it/ricerca-negozi/conad-via-case-nuove-russo-62-98066-patti--006305", "nome": "Conad, Patti", "indirizzo": "Via Case Nuove Russo 62, 98066 Patti", "lat": 38.139328, "lon": 14.989024},
+          {"link": "https://www.conad.it/ricerca-negozi/conad-via-sicilia-9-98063-gioiosa-marea--006304", "nome": "Conad, Gioiosa Marea", "indirizzo": "Via Sicilia 9, San Giorgio, 98063 Gioiosa Marea", "lat": 38.1727906, "lon": 14.9434714},
+          {"link": "https://www.conad.it/ricerca-negozi/conad-via-licari-contrada-schino-snc-98063-gioiosa-marea--006306", "nome": "Conad, Gioiosa Marea", "indirizzo": "Via Licari, Contrada Schino, 98063 Gioiosa Marea", "lat": 38.177937, "lon": 14.900692},
+          {"link": "https://www.conad.it/ricerca-negozi/conad-via-nazionale-contrada-dromo-snc-98054-furnari--008827", "nome": "Conad, Furnari", "indirizzo": "Via Nazionale, Contrada Dromo, 98054 Furnari", "lat": 38.116885, "lon": 15.119489},
+          {"link": "https://www.conad.it/ricerca-negozi/conad-superstore-contrada-s-antonio-snc-98011-barcellona-pozzo-di-gotto--010394", "nome": "Conad Superstore, Barcellona Pozzo di Gotto", "indirizzo": "Contrada S. Antonio, 98011 Barcellona Pozzo di Gotto", "lat": 38.150481, "lon": 15.191225},
+          {"link": "https://www.conad.it/ricerca-negozi/conad-via-xx-settembre-184-98057-milazzo--009631", "nome": "Conad, Milazzo", "indirizzo": "Via XX Settembre 184, 98057 Milazzo", "lat": 38.224355, "lon": 15.239758},
+          {"link": "https://www.conad.it/ricerca-negozi/conad-via-nazionale-389-98042-pace-del-mela--010494", "nome": "Conad, Pace del Mela", "indirizzo": "Via Nazionale 389, 98042 Pace del Mela", "lat": 38.1998455, "lon": 15.3030581},
+          {"link": "https://www.conad.it/ricerca-negozi/conad-via-ugo-bassi-isolato-157-87-98122-messina--010178", "nome": "Conad, Messina", "indirizzo": "Via Ugo Bassi 87, 98122 Messina", "lat": 38.1833662, "lon": 15.5558519},
+          {"link": "https://www.conad.it/ricerca-negozi/conad-superstore-viale-giostra-sn-contrada-san-michele-snc-98100-messina--009531", "nome": "Conad Superstore, Messina", "indirizzo": "Viale Giostra, Contrada San Michele, 98100 Messina", "lat": 38.218694, "lon": 15.533177},
+          {"link": "https://www.conad.it/ricerca-negozi/conad-contrada-malvicino-2-98071-capo-dorlando--007736", "nome": "Conad, Capo d'Orlando", "indirizzo": "Contrada Malvicino 2, 98071 Capo d'Orlando", "lat": 38.121803, "lon": 14.721795},
+          {"link": "https://www.conad.it/ricerca-negozi/conad-via-benedetto-russo-snc-98070-torrenova--005438", "nome": "Conad, Torrenova", "indirizzo": "Via Benedetto Russo, 98070 Torrenova", "lat": 38.0945001, "lon": 14.679244},
+          {"link": "https://www.conad.it/ricerca-negozi/conad-via-etna-1-98070-acquedolci--009132", "nome": "Conad, Acquedolci", "indirizzo": "Via Etna 1, 98070 Acquedolci", "lat": 38.056685, "lon": 14.573229},
+          {"link": "https://www.conad.it/ricerca-negozi/conad-city-via-buttitta-snc-98077-santo-stefano-di-camastra--007781", "nome": "Conad City, Santo Stefano di Camastra", "indirizzo": "Via Buttitta, 98077 Santo Stefano di Camastra", "lat": 38.014059, "lon": 14.348048}
+        ],
+        "volantini": "data-flyers=\"([^\"]*)\"",
+        "campiVolantino": {
+          "pdf": "pdfUrl",
+          "titolo": "title",
+          "dal": "validFrom",
+          "al": "validTo"
+        },
+        "togliDalLink": "\\?_u=.*$",
+        "generiche": ["volantino", "catalogo", "offerte"]
+      }
+    },
+    {
+      "id": "deco",
+      "nome": "Decò",
+      "tipo": "supermercato",
+      "parole": ["deco"],
+      "pagina": "https://supermercatideco.gruppoarena.it/volantini/",
+      "riserva": "https://www.promoqui.it/volantino/deco",
+      "regole": {
+        "negozi": "var all_markers = (\\[.*?\\]);",
+        "campiNegozio": {
+          "link": "{url}",
+          "nome": "{title}",
+          "indirizzo": "{content}",
+          "lat": "lat",
+          "lon": "lng"
+        },
+        "nomeNegozio": "^(.+?) a (.+?) \\([A-Z]{2}\\)$",
+        "blocco": "class=\"[^\"]*sn_flyers_item.*?(?=class=\"[^\"]*sn_flyers_item|</section>)",
+        "pdf": "href=\"([^\"]+\\.pdf)\"",
+        "titolo": "class=\"h[34] mb-2[^\"]*\">([^<]*)<",
+        "date": "dal\\s+(\\d{1,2})/(\\d{1,2})(?:/(\\d{4}))?\\s+al\\s+(\\d{1,2})/(\\d{1,2})(?:/(\\d{4}))?",
+        "generiche": ["supermercati", "supermercato", "maxistore", "superstore", "iperstore", "local", "gourmet", "catalogo", "volantino", "offerte"],
+        "correzioni": {
+          "deco'": "decò",
+          "deco’": "decò"
+        }
+      }
+    },
+    {
+      "id": "superconveniente",
+      "nome": "SuperConveniente",
+      "tipo": "supermercato",
+      "parole": ["superconveniente", "super conveniente"],
+      "pagina": "https://superconveniente.gruppoarena.it/volantini/",
+      "riserva": "https://www.promoqui.it/milazzo/volantino/superconveniente",
+      "regole": {
+        "negozi": "var all_markers = (\\[.*?\\]);",
+        "campiNegozio": {
+          "link": "{url}",
+          "nome": "{title}",
+          "indirizzo": "{content}",
+          "lat": "lat",
+          "lon": "lng"
+        },
+        "nomeNegozio": "^(.+?) a (.+?) \\([A-Z]{2}\\)$",
+        "blocco": "class=\"[^\"]*sn_flyers_item.*?(?=class=\"[^\"]*sn_flyers_item|</section>)",
+        "pdf": "href=\"([^\"]+\\.pdf)\"",
+        "titolo": "class=\"h[34] mb-2[^\"]*\">([^<]*)<",
+        "date": "dal\\s+(\\d{1,2})/(\\d{1,2})(?:/(\\d{4}))?\\s+al\\s+(\\d{1,2})/(\\d{1,2})(?:/(\\d{4}))?",
+        "motivi": {
+          "natale": "Natale",
+          "capodanno": "Capodanno",
+          "carnevale": "Carnevale",
+          "pasqua": "Pasqua",
+          "ferragosto": "Ferragosto",
+          "halloween": "Halloween"
+        },
+        "correzioni": {
+          "superconveniente": "SuperConveniente"
+        }
+      }
+    },
+    {
+      "id": "boningros",
+      "nome": "Boningros",
+      "tipo": "supermercato",
+      "parole": ["boningros"],
+      "pagina": "https://boningros.it",
+      "regole": {
+        "negozi": "window\\.__pdvs = (\\[.*?\\]);",
+        "campiNegozio": {
+          "link": "https://boningros.it/flyers?pdv={cod_pdv}",
+          "nome": "Boningros, {nome}",
+          "indirizzo": "{indirizzo}, {citta}",
+          "lat": "lat",
+          "lon": "lng"
+        },
+        "blocco": "<h3.*?(?=<h3|$)",
+        "pdf": "href=\"([^\"]*/volantino/[^\"]+)\"",
+        "titolo": "<h3[^>]*>([^<]*)<",
+        "date": "dal\\s+(\\d{1,2})/(\\d{1,2})(?:/(\\d{4}))?\\s+al\\s+(\\d{1,2})/(\\d{1,2})(?:/(\\d{4}))?",
+        "generiche": ["volantino", "catalogo", "offerte"]
+      }
+    },
+    {
+      "id": "paghipoco",
+      "nome": "PaghiPoco",
+      "tipo": "supermercato",
+      "parole": ["paghipoco", "paghi poco"],
+      "pagina": "https://paghipoco.com",
+      "riserva": "https://www.promoqui.it/volantino/paghipoco",
+      "regole": {
+        "nascosti": "elementor-hidden-mobile",
+        "blocco": "elementor-image-box-title\">.*?</p>",
+        "dove": "^[^>]*>\\s*(?:<a[^>]*>)?\\s*([^<]*)<",
+        "generico": "generico",
+        "pdf": "href=\"([^\"]+\\.pdf)\"",
+        "motivi": {
+          "natale": "Natale",
+          "capodanno": "Capodanno",
+          "carnevale": "Carnevale",
+          "pasqua": "Pasqua",
+          "ferragosto": "Ferragosto",
+          "halloween": "Halloween"
+        }
+      }
+    },
+    {
+      "id": "coop",
+      "nome": "Coop",
+      "tipo": "supermercato",
+      "parole": ["coop", "ipercoop", "incoop"],
+      "pagina": "https://coopgrupporadenza.it/volantini/",
+      "riserva": "https://www.promoqui.it/volantino/coop",
+      "regole": {
+        "negozi": "window\\.COOP = \\{\"negozi\":(\\[.*?\\}\\])",
+        "campiNegozio": {
+          "link": "{url}",
+          "nome": "{formato}, {citta}",
+          "indirizzo": "{indirizzo}, {citta}",
+          "lat": "lat",
+          "lon": "lng"
+        },
+        "nomeNegozio": "^(\\w+), (.+)$",
+        "blocco": "<article class=\"volantino.*?</article>",
+        "dove": "data-negozi=\"([^\"]*)\"",
+        "pdf": "href=\"([^\"]*/scarica-pdf/[^\"]+)\"",
+        "titolo": "volantino__titolo\">\\s*<a[^>]*>([^<]*)<",
+        "generiche": [
+          "volantino",
+          "catalogo",
+          "offerte",
+          "ipercoop",
+          "incoop",
+          "superstore"
+        ]
+      }
+    },
+    {
+      "id": "despar",
+      "nome": "Despar",
+      "tipo": "supermercato",
+      "parole": ["despar", "eurospar", "interspar"],
+      "pagina": "https://www.desparmessina.it/volantino-despar-messina-333",
+      "riserva": "https://www.promoqui.it/volantino/despar",
+      "regole": {
+        "blocco": "volantino offerte[^<]*<",
+        "vedi": "<iframe[^>]+src=\"([^\"]*fliphtml5[^\"]*)\""
+      }
+    },
+    {
+      "id": "lidl",
+      "nome": "Lidl",
+      "tipo": "supermercato",
+      "parole": ["lidl"],
+      "pagina": "https://www.lidl.it/c/volantino-lidl/s10018048",
+      "riserva": "https://www.promoqui.it/volantino/lidl",
+      "regole": {
+        "blocco": "class=\"flyer__name\">.*?</span>"
+      }
+    },
+    {
+      "id": "eurospin",
+      "nome": "Eurospin",
+      "tipo": "supermercato",
+      "parole": ["eurospin"],
+      "pagina": "https://www.eurospin.com/it-it/volantino/",
+      "riserva": "https://www.promoqui.it/volantino/eurospin",
+      "regole": {
+        "blocco": "national-flyer-slide.*?</li>",
+        "titolo": "flyer-title[^>]*>([^<]*)<",
+        "vedi": "href=\"(https://flyer\\.eurospin\\.com/[^\"]+)\"",
+        "motivi": {
+          "natale": "Natale",
+          "capodanno": "Capodanno",
+          "carnevale": "Carnevale",
+          "pasqua": "Pasqua",
+          "ferragosto": "Ferragosto",
+          "halloween": "Halloween"
+        }
+      }
+    },
+    {
+      "id": "md",
+      "nome": "MD",
+      "tipo": "supermercato",
+      "parole": ["md", "md discount"],
+      "pagina": "https://www.mdspa.it/volantino/",
+      "riserva": "https://www.promoqui.it/volantino/md",
+      "regole": {
+        "blocco": "Offerte Volantino MD.*?</h3>"
+      }
+    },
+    {
+      "id": "max",
+      "nome": "MAX",
+      "tipo": "supermercato",
+      "parole": ["max"],
+      "pagina": "https://www.supermercatimax.it/esplora-volantini/",
+      "riserva": "https://www.promoqui.it/messina/max-supermercati",
+      "regole": {
+        "schede": "card-store__info-address\">(?<indirizzo>[^<]+)<(?:(?!card-store__info-address).)*?href=\"(?<link>https://promo\\.supermercatimax\\.it/punti-vendita/[^\"]+)\""
+      }
+    },
+    {
+      "id": "sisa",
+      "nome": "Sisa",
+      "tipo": "supermercato",
+      "parole": ["sisa"],
+      "pagina": "https://sisasiciliaspa.it/promozioni",
+      "riserva": "https://www.promoqui.it/volantino/sisa",
+      "regole": {
+        "senzaDate": true,
+        "blocco": "<a href=\"https://volantinosmart\\.it/preview/(?:(?!</a>).)*?Volantino (?:<!-- -->)?SISA<",
+        "vedi": "href=\"([^\"]+)\""
+      }
+    },
+    {
+      "id": "ard",
+      "nome": "ARD Discount",
+      "tipo": "supermercato",
+      "parole": ["ard", "ard discount"],
+      "pagina": "https://www.arddiscount.it/punti-vendita/messina/",
+      "riserva": "https://www.doveconviene.it/volantino/ard-discount",
+      "nota": "Il volantino è in fondo alla pagina",
+      "elenco": {
+        "provincia": "ME",
+        "posizione": "\"latitude\":\"(?<lat>[\\d.]+)\",\"longitude\":\"(?<lon>[\\d.]+)\""
+      },
+      "regole": {
+        "schede": "href=\"(?<link>/punti-vendita/[^/\"]+/[^\"]+)\"(?:(?!href=).)*?pv-city\">(?<paese>[^<]+)<(?:(?!href=).)*?pv-address\">(?<indirizzo>[^<]+)<"
+      }
+    },
+    {
+      "id": "crai",
+      "nome": "Crai",
+      "tipo": "supermercato",
+      "parole": ["crai"],
+      "pagina": "https://crai.it/negozi-e-volantini/5947-crai-new-ptcf-srl-torrenova",
+      "elenco": {
+        "negozi": [
+          {"link": "https://crai.it/negozi-e-volantini/5947-crai-new-ptcf-srl-torrenova", "nome": "Crai, Torrenova", "indirizzo": "Via Zappulla 10, 98070 Torrenova", "lat": 38.109088, "lon": 14.706137},
+          {"link": "https://crai.it/negozi-e-volantini/5946-crai-new-ptcf-srl-giancola", "nome": "Crai, Sant'Agata di Militello", "indirizzo": "Contrada Giancola, 98076 Sant'Agata di Militello"}
+        ]
+      },
+      "regole": {
+        "blocco": "e2etest=\"store-flyer\".*?Leggi il volantino",
+        "pdf": "href=\"(https://strapi\\.crai\\.it/uploads/[^\"]+\\.pdf)\"",
+        "titolo": "Le nostre offerte</p>.*?<p[^>]*>([^<]+)</p>",
+        "motivi": {
+          "natale": "Natale",
+          "capodanno": "Capodanno",
+          "carnevale": "Carnevale",
+          "pasqua": "Pasqua",
+          "ferragosto": "Ferragosto",
+          "halloween": "Halloween"
+        }
+      }
+    },
+    {
+      "id": "sigma",
+      "nome": "Sigma",
+      "tipo": "supermercato",
+      "parole": ["sigma"],
+      "pagina": "https://www.supersigma.com/pdv/sigma-di-terme-vigliatore-1-maggio/",
+      "elenco": {
+        "negozi": [
+          {"link": "https://www.supersigma.com/pdv/iper-sigma-di-barcellona-martino/", "nome": "Iper Sigma, Barcellona Pozzo di Gotto", "indirizzo": "Via Onorevole Martino, 98051 Barcellona Pozzo di Gotto", "lat": 38.1436198, "lon": 15.2046689},
+          {"link": "https://www.supersigma.com/pdv/sigma-di-barcellona-regina-margherita/", "nome": "Sigma, Barcellona Pozzo di Gotto", "indirizzo": "Via Regina Margherita 91, 98051 Barcellona Pozzo di Gotto", "lat": 38.1442245, "lon": 15.2172323},
+          {"link": "https://www.supersigma.com/pdv/sigma-di-barcellona-rosmini/", "nome": "Sigma, Barcellona Pozzo di Gotto", "indirizzo": "Via Rosmini 8, 98051 Barcellona Pozzo di Gotto", "lat": 38.1544116, "lon": 15.2314813},
+          {"link": "https://www.supersigma.com/pdv/sigma-di-barcellona-santandrea/", "nome": "Sigma, Barcellona Pozzo di Gotto", "indirizzo": "Via Sant'Andrea 207, 98051 Barcellona Pozzo di Gotto", "lat": 38.1544082, "lon": 15.2155278},
+          {"link": "https://www.supersigma.com/pdv/sigma-di-messina-2/", "nome": "Sigma, Messina", "indirizzo": "Via Carlo Botta Is. 206, 98100 Messina", "lat": 38.189789, "lon": 15.548196},
+          {"link": "https://www.supersigma.com/pdv/sigma-di-messina-messina/", "nome": "Sigma, Messina", "indirizzo": "Piazza Fulci, 98122 Messina", "lat": 38.1889672, "lon": 15.5559988},
+          {"link": "https://www.supersigma.com/pdv/sigma-di-messina/", "nome": "Sigma, Messina", "indirizzo": "S.S. 114 km 3900 Complesso Due Palme, 98124 Messina", "lat": 38.154533, "lon": 15.53135},
+          {"link": "https://www.supersigma.com/pdv/sigma-di-milazzo-milazzo-regis/", "nome": "Sigma, Milazzo", "indirizzo": "Via Massimiliano Regis 81/87, 98057 Milazzo", "lat": 38.2192833, "lon": 15.2367451},
+          {"link": "https://www.supersigma.com/pdv/sigma-di-milazzo-san-papino/", "nome": "Sigma, Milazzo", "indirizzo": "Piazza San Papino, 98057 Milazzo", "lat": 38.2263619, "lon": 15.2387687},
+          {"link": "https://www.supersigma.com/pdv/sigma-di-roccalumera/", "nome": "Sigma, Roccalumera", "indirizzo": "Roccalumera, 98027 Roccalumera", "lat": 37.974623, "lon": 15.3938304},
+          {"link": "https://www.supersigma.com/pdv/sigma-di-rometta-nazionale/", "nome": "Sigma, Rometta", "indirizzo": "Via Nazionale 330, 98043 Rometta", "lat": 38.2296705, "lon": 15.4073767},
+          {"link": "https://www.supersigma.com/pdv/sigma-di-santagata-di-militello-medici-n/", "nome": "Sigma, Sant'Agata di Militello", "indirizzo": "Via Medici 4, 98076 Sant'Agata di Militello", "lat": 38.06556, "lon": 14.62483},
+          {"link": "https://www.supersigma.com/pdv/sigma-di-terme-vigliatore-1-maggio/", "nome": "Sigma, Terme Vigliatore", "indirizzo": "Via 1° Maggio 3, 98050 Terme Vigliatore", "lat": 38.1361239, "lon": 15.1642813},
+          {"link": "https://www.supersigma.com/pdv/sigma-di-torregrotta-xxi-ottobre/", "nome": "Sigma, Torregrotta", "indirizzo": "Via XXI Ottobre 303, 98040 Torregrotta", "lat": 38.199796, "lon": 15.3500995},
+          {"link": "https://www.supersigma.com/pdv/sigma-di-venetico-officine/", "nome": "Sigma, Venetico", "indirizzo": "Via delle Officine 20, 98040 Venetico", "lat": 38.2194603, "lon": 15.3670587}
+        ]
+      },
+      "riserva": "https://www.doveconviene.it/barcellona-pozzo-di-gotto/volantino/sigma",
+      "regole": {
+        "blocco": "card-type-volantino.*?Scopri le offerte",
+        "titolo": "<strong>([^<]+)</strong>",
+        "vedi": "href='(https://www\\.supersigma\\.com/sfoglia-volantino/[^']+)'",
+        "motivi": {
+          "natale": "Natale",
+          "capodanno": "Capodanno",
+          "carnevale": "Carnevale",
+          "pasqua": "Pasqua",
+          "ferragosto": "Ferragosto",
+          "halloween": "Halloween"
+        }
+      }
+    },
+    {
+      "id": "unieuro",
+      "nome": "Unieuro",
+      "tipo": "elettronica",
+      "parole": ["unieuro"],
+      "pagina": "https://www.unieuro.it/online/volantino",
+      "riserva": "https://www.promoqui.it/volantino/unieuro",
+      "regole": {
+        "blocco": "class=\"title\">[^<]*</p>\\s*<p[^>]*class=\"enddate-disclaimer\">.*?</a>",
+        "titolo": "class=\"title\">([^<]*)<",
+        "vedi": "href=\"([^\"]+)\"",
+        "generiche": [
+          "volantino",
+          "catalogo",
+          "offerte"
+        ]
+      }
+    },
+    {
+      "id": "sinergy",
+      "nome": "Sinergy",
+      "tipo": "elettronica",
+      "parole": ["sinergy"],
+      "pagina": "https://www.sinergy-store.com/volantino/",
+      "riserva": "https://www.doveconviene.it/messina/volantino/sinergy",
+      "regole": {
+        "blocco": "class=\"extra-description\">.*?<div",
+        "vedi": "href=\"([^\"]*sfogliabile[^\"]*)\"",
+        "togliDalLink": "\\?.*$"
+      }
+    },
+    {
+      "id": "euronics",
+      "nome": "Euronics",
+      "tipo": "elettronica",
+      "parole": ["euronics"],
+      "pagina": "https://www.euronics.it/volantini",
+      "riserva": "https://www.promoqui.it/volantino/euronics",
+      "unaPagina": true,
+      "elenco": {
+        "pagina": "https://www.euronics.it/elenco-negozi-per-regione",
+        "schede": "href=\"(?<link>/store\\?storeId=\\d+)\"[^>]*><strong>[^<]*</strong>\\s*-\\s*(?<paese>[^,<]+),\\s*(?<indirizzo>[^<]*)</a>",
+        "posizione": "data-loc=\"(?<lat>[\\d.]+),(?<lon>[\\d.]+)\""
+      }
+    },
+    {
+      "id": "expert",
+      "nome": "Expert",
+      "tipo": "elettronica",
+      "parole": ["expert"],
+      "pagina": "https://www.expert.it/it/it/exp/vl/volantino/ve00",
+      "riserva": "https://www.doveconviene.it/messina/volantino/expert"
+    },
+    {
+      "id": "mediaworld",
+      "nome": "MediaWorld",
+      "tipo": "elettronica",
+      "parole": ["mediaworld", "media world"],
+      "pagina": "https://www.mediaworld.it",
+      "riserva": "https://www.doveconviene.it/messina/volantino/mediaworld"
+    },
+    {
+      "id": "trony",
+      "nome": "Trony",
+      "tipo": "elettronica",
+      "parole": ["trony"],
+      "pagina": "https://www.trony.it",
+      "riserva": "https://www.doveconviene.it/messina/volantino/trony"
+    },
+    {
+      "id": "acquaesapone",
+      "nome": "Acqua & Sapone",
+      "tipo": "igiene",
+      "parole": ["acqua sapone", "acqua e sapone"],
+      "pagina": "https://www.acquaesapone.it/sicilia",
+      "riserva": "https://www.doveconviene.it/milazzo/volantino/acqua-sapone",
+      "elenco": {
+        "negozi": [
+          {"link": "https://www.acquaesapone.it/puntivendita/acqua-sapone-patti-via-papa-giovanni-xxiii-28/", "nome": "Acqua & Sapone, Patti", "indirizzo": "Via Papa Giovanni XXIII 28, 98066 Patti"},
+          {"link": "https://www.acquaesapone.it/puntivendita-orari/?regione=sicilia#capo-d-orlando", "nome": "Acqua & Sapone, Capo d'Orlando", "indirizzo": "Via Libertà 57/61, 98071 Capo d'Orlando"},
+          {"link": "https://www.acquaesapone.it/puntivendita-orari/?regione=sicilia#sant-agata-di-militello", "nome": "Acqua & Sapone, Sant'Agata di Militello", "indirizzo": "Via Medici 330, 98076 Sant'Agata di Militello"},
+          {"link": "https://www.acquaesapone.it/puntivendita-orari/?regione=sicilia#milazzo", "nome": "Acqua & Sapone, Milazzo", "indirizzo": "Via Giorgio Rizzo 78, 98057 Milazzo"},
+          {"link": "https://www.acquaesapone.it/puntivendita-orari/?regione=sicilia#messina-battisti", "nome": "Acqua & Sapone, Messina", "indirizzo": "Via Cesare Battisti 317, 98100 Messina"},
+          {"link": "https://www.acquaesapone.it/puntivendita-orari/?regione=sicilia#messina-la-farina", "nome": "Acqua & Sapone, Messina", "indirizzo": "Via Giuseppe La Farina 261, 98124 Messina"},
+          {"link": "https://www.acquaesapone.it/puntivendita-orari/?regione=sicilia#messina-contesse", "nome": "Acqua & Sapone, Messina", "indirizzo": "Via Contesse, 98100 Messina"},
+          {"link": "https://www.acquaesapone.it/puntivendita/acqua-sapone-messina-viale-italia-51/", "nome": "Acqua & Sapone, Messina", "indirizzo": "Viale Italia 51, 98123 Messina"},
+          {"link": "https://www.acquaesapone.it/puntivendita/acqua-sapone-messina-via-catania-162/", "nome": "Acqua & Sapone, Messina", "indirizzo": "Via Catania 162, 98124 Messina"}
+        ]
+      },
+      "regole": {
+        "blocco": "href=\"[^\"]*/promozioni/volantino-(?:(?!</article>).)*",
+        "vedi": "href=\"([^\"]+)\"",
+        "togliDalLink": "\\?.*$"
+      }
+    },
+    {
+      "id": "bricocenter",
+      "nome": "Bricocenter",
+      "tipo": "bricolage",
+      "parole": ["bricocenter"],
+      "pagina": "https://www.bricocenter.it",
+      "riserva": "https://www.promoqui.it/volantino/bricocenter"
+    },
+    {
+      "id": "giocheria",
+      "nome": "Giocheria",
+      "tipo": "giocattoli",
+      "parole": ["giocheria"],
+      "pagina": "https://giocheria.it",
+      "riserva": "https://www.doveconviene.it/milazzo/volantino/giocheria",
+      "nota": "Il catalogo si apre dalla prima pagina"
+    },
+    {
+      "id": "toyscenter",
+      "nome": "Toys Center",
+      "tipo": "giocattoli",
+      "parole": ["toys center"],
+      "pagina": "https://www.toyscenter.it",
+      "riserva": "https://www.doveconviene.it/volantino/toys-center",
+      "nota": "Sul sito ci sono le promozioni, non un volantino"
+    },
+    {
+      "id": "penny",
+      "nome": "Penny",
+      "tipo": "supermercato",
+      "parole": ["penny", "penny market"],
+      "pagina": "https://www.penny.it",
+      "regole": {
+        "blocco": "volantino-mobile\"[^>]*aria-label=\"[^\"]*[Dd]al \\d[^\"]*\"(?!.*volantino-mobile\"[^>]*aria-label=\"[^\"]*[Dd]al \\d)",
+        "vedi": "href=\"(/sfoglia-il-volantino-mobile)\""
+      }
+    },
+    {
+      "id": "todis",
+      "nome": "Todis",
+      "tipo": "supermercato",
+      "parole": ["todis"],
+      "pagina": "https://www.todis.it/volantini-sicilia/",
+      "regole": {
+        "blocco": "<div class=\"elementor-heading-title elementor-size-default\">(?:(?!Sfoglia il volantino).)*Sfoglia il volantino",
+        "titolo": "elementor-size-default\">([^<]*)<",
+        "vedi": "href=\"(https://www\\.todis\\.it/volantini/[^\"]+)\"",
+        "motivi": {
+          "natale": "Natale",
+          "capodanno": "Capodanno",
+          "carnevale": "Carnevale",
+          "pasqua": "Pasqua",
+          "ferragosto": "Ferragosto",
+          "halloween": "Halloween"
+        }
+      }
+    },
+    {
+      "id": "isoladeitesori",
+      "nome": "L'Isola dei Tesori",
+      "tipo": "animali",
+      "parole": ["isola dei tesori"],
+      "pagina": "https://www.isoladeitesori.it/volantino/volantino.html",
+      "paginaDati": "https://isoladeitesori.inpublish.it/catena/",
+      "riserva": "https://www.doveconviene.it/offerte/isola-dei-tesori",
+      "regole": {
+        "blocco": "content=\"Offerte valide[^\"]*",
+        "vedi": "og:url\" content=\"([^\"]+)\"",
+        "motivi": {
+          "natale": "Natale",
+          "capodanno": "Capodanno",
+          "carnevale": "Carnevale",
+          "pasqua": "Pasqua",
+          "ferragosto": "Ferragosto",
+          "halloween": "Halloween"
+        }
+      }
+    },
+    {
+      "id": "arcaplanet",
+      "nome": "Arcaplanet",
+      "tipo": "animali",
+      "parole": ["arcaplanet"],
+      "pagina": "https://www.arcaplanet.it/volantino-mese",
+      "paginaDati": "https://www.arcaplanet.it/page-data/volantino-mese/page-data.json",
+      "riserva": "https://www.doveconviene.it/milazzo/volantino/arcaplanet",
+      "regole": {
+        "senzaDate": true,
+        "blocco": "\"flyerId\":\"\\d+\"",
+        "vedi": "\"flyerId\":\"(\\d+)\"",
+        "vediCon": "https://arcaplanet.volantinoggi.it/fr/{vedi}"
+      }
+    },
+    {
+      "id": "kik",
+      "nome": "KiK",
+      "tipo": "abbigliamento",
+      "parole": ["kik"],
+      "pagina": "https://www.kik.it/volantino",
+      "paginaDati": "https://view.publitas.com/kik-textilien-und-non-food-gmbh-it/",
+      "riserva": "https://www.promoqui.it/messina/kik",
+      "regole": {
+        "senzaDate": true,
+        "blocco": "asset-root\" content=\"(?![^\"]*[Pp]latzhalter)[^\"]+\"",
+        "vedi": "content=\"([^\"]+)\"",
+        "togliDalLink": "assets/$"
+      }
+    },
+    {
+      "id": "tigota",
+      "nome": "Tigotà",
+      "tipo": "igiene",
+      "parole": ["tigota"],
+      "pagina": "https://www.tigota.it/volantino-negozi-tigota",
+      "riserva": "https://www.promoqui.it/messina/tigota",
+      "regole": {
+        "blocco": "[Vv]olantino d[^<]{3,20}<.*?</a>",
+        "mese": "[Vv]olantino d(?:i\\s+|\\W+)([A-Za-z]+)",
+        "vedi": "href=\"(https://volantino\\.tigota\\.it/[^\"]+)\""
+      }
+    },
+    {
+      "id": "decathlon",
+      "nome": "Decathlon",
+      "tipo": "sport",
+      "parole": ["decathlon"],
+      "pagina": "https://www.decathlon.it",
+      "nota": "Sul sito ci sono le promozioni, non un volantino"
+    },
+    {
+      "id": "carrefour",
+      "nome": "Carrefour",
+      "tipo": "supermercato",
+      "parole": ["carrefour"],
+      "pagina": "https://www.carrefour.it"
+    },
+    {
+      "id": "leroymerlin",
+      "nome": "Leroy Merlin",
+      "tipo": "bricolage",
+      "parole": ["leroy merlin"],
+      "pagina": "https://www.leroymerlin.it/volantini/",
+      "riserva": "https://www.doveconviene.it/catania/volantino/leroy-merlin"
+    },
+    {
+      "id": "risparmiocasa",
+      "nome": "Risparmio Casa",
+      "tipo": "casa",
+      "parole": ["risparmio casa"],
+      "pagina": "https://www.risparmiocasa.com/volantino/",
+      "riserva": "https://www.doveconviene.it/volantino/risparmio-casa",
+      "nota": "In fondo alla pagina si sceglie il negozio"
+    },
+    {
+      "id": "ovs",
+      "nome": "OVS",
+      "tipo": "abbigliamento",
+      "parole": ["ovs"],
+      "pagina": "https://www.ovs.it/it/it/c/promozioni/",
+      "nota": "Sul sito ci sono le promozioni, non un volantino"
+    },
+    {
+      "id": "upim",
+      "nome": "Upim",
+      "tipo": "abbigliamento",
+      "parole": ["upim"],
+      "pagina": "https://www.upim.com/it/it/",
+      "riserva": "https://www.doveconviene.it/catalogo/upim",
+      "nota": "Sul sito ci sono le promozioni, non un volantino"
+    },
+    {
+      "id": "ikea",
+      "nome": "IKEA",
+      "tipo": "casa",
+      "parole": ["ikea"],
+      "pagina": "https://www.ikea.com/it/it/offers/",
+      "nota": "Sul sito ci sono le offerte, non un volantino"
+    },
+    {
+      "id": "pepco",
+      "nome": "Pepco",
+      "tipo": "casa",
+      "parole": ["pepco"],
+      "pagina": "https://pepco.it",
+      "riserva": "https://www.promoqui.it/offerte/pepco"
+    },
+    {
+      "id": "tedi",
+      "nome": "TEDi",
+      "tipo": "casa",
+      "parole": ["tedi"],
+      "pagina": "https://www.tedi.com/it/assortimento/volantino",
+      "riserva": "https://www.promoqui.it/volantino/tedi"
+    },
+    {
+      "id": "prenatal",
+      "nome": "Prénatal",
+      "tipo": "bambini",
+      "parole": ["prenatal"],
+      "pagina": "https://www.prenatal.com/catalog/",
+      "riserva": "https://www.doveconviene.it/volantino/prenatal"
+    },
+    {
+      "id": "obi",
+      "nome": "OBI",
+      "tipo": "bricolage",
+      "parole": ["obi"],
+      "pagina": "https://www.obi-italia.it"
+    },
+    {
+      "id": "tecnomat",
+      "nome": "Tecnomat",
+      "tipo": "bricolage",
+      "parole": ["tecnomat"],
+      "pagina": "https://www.tecnomat.it/it/"
+    },
+    {
+      "id": "bricoio",
+      "nome": "Brico io",
+      "tipo": "bricolage",
+      "parole": ["brico io"],
+      "pagina": "https://www.bricoio.it",
+      "riserva": "https://www.doveconviene.it/volantino/bricoio"
+    },
+    {
+      "id": "bricook",
+      "nome": "Brico OK",
+      "tipo": "bricolage",
+      "parole": ["brico ok"],
+      "pagina": "https://www.bricook.it"
+    },
+    {
+      "id": "bricofer",
+      "nome": "Bricofer",
+      "tipo": "bricolage",
+      "parole": ["bricofer"],
+      "pagina": "https://www.bricofer.it/volantini-bricofer"
+    },
+    {
+      "id": "comet",
+      "nome": "Comet",
+      "tipo": "elettronica",
+      "parole": ["comet"],
+      "pagina": "https://www.comet.it"
+    },
+    {
+      "id": "esselunga",
+      "nome": "Esselunga",
+      "tipo": "supermercato",
+      "parole": ["esselunga"],
+      "pagina": "https://www.esselunga.it"
+    },
+    {
+      "id": "pam",
+      "nome": "Pam Panorama",
+      "tipo": "supermercato",
+      "parole": ["pam panorama", "pam"],
+      "pagina": "https://www.pampanorama.it"
+    },
+    {
+      "id": "aldi",
+      "nome": "Aldi",
+      "tipo": "supermercato",
+      "parole": ["aldi"],
+      "pagina": "https://www.aldi.it/volantino-online"
+    },
+    {
+      "id": "ins",
+      "nome": "In's",
+      "tipo": "supermercato",
+      "parole": ["in s", "in s mercato", "ins mercato"],
+      "pagina": "https://www.insmercato.it/volantino/"
+    },
+    {
+      "id": "famila",
+      "nome": "Famila",
+      "tipo": "supermercato",
+      "parole": ["famila"],
+      "pagina": "https://www.famila.it/mondo-famila/insegne-famila",
+      "nota": "Sul sito si sceglie prima la zona"
+    },
+    {
+      "id": "iper",
+      "nome": "Iper La grande i",
+      "tipo": "supermercato",
+      "parole": ["iper la grande i"],
+      "pagina": "https://www.iper.it"
+    },
+    {
+      "id": "ilgigante",
+      "nome": "Il Gigante",
+      "tipo": "supermercato",
+      "parole": ["il gigante"],
+      "pagina": "https://ilgigante.net/volantini/"
+    },
+    {
+      "id": "tigre",
+      "nome": "Tigre",
+      "tipo": "supermercato",
+      "parole": ["tigre", "oasi tigre"],
+      "pagina": "https://www.oasitigre.it/it/negozi-volantini.html"
+    },
+    {
+      "id": "prix",
+      "nome": "Prix",
+      "tipo": "supermercato",
+      "parole": ["prix"],
+      "pagina": "https://www.prixquality.com"
+    },
+    {
+      "id": "basko",
+      "nome": "Basko",
+      "tipo": "supermercato",
+      "parole": ["basko"],
+      "pagina": "https://www.basko.it"
+    },
+    {
+      "id": "ekom",
+      "nome": "Ekom",
+      "tipo": "supermercato",
+      "parole": ["ekom"],
+      "pagina": "https://www.ekomdiscount.it"
+    },
+    {
+      "id": "mondoconvenienza",
+      "nome": "Mondo Convenienza",
+      "tipo": "casa",
+      "parole": ["mondo convenienza"],
+      "pagina": "https://www.mondoconv.it"
+    },
+    {
+      "id": "jysk",
+      "nome": "JYSK",
+      "tipo": "casa",
+      "parole": ["jysk"],
+      "pagina": "https://jysk.it/volantini-e-cataloghi"
+    },
+    {
+      "id": "conforama",
+      "nome": "Conforama",
+      "tipo": "casa",
+      "parole": ["conforama"],
+      "pagina": "https://www.conforama.it"
+    }
+  ]
+}
