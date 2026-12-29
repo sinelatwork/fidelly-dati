@@ -1,0 +1,4 @@
+{"versione": 1, "catena": "altri", "nome": "Altri", "province": ["ME"], "aggiornato": "2026-12-29", "negozi": [
+{"id": "node/10053335254", "nome": "Natoli", "indirizzo": "Via Papa Giovanni XXIII 28, 98066 Patti", "comune": "Patti", "telefono": "0941 21969; 0941 362574", "orari": "Mo-Sa 08:30-13:30,16:00-20:00; Su 09:00-13:00", "sito": "https://www.facebook.com/natolisebastiano", "lat": 38.1489222, "lon": 14.9783756},
+{"id": "node/11701165572", "nome": "Pandora", "indirizzo": "Via Firenze, Parco Corolla, 98057 Milazzo", "comune": "Milazzo", "telefono": "090 9146177", "orari": "Mo-Su 09:00-21:00", "lat": 38.1863834, "lon": 15.266955}
+]}
