@@ -1,4 +1,4 @@
-{"versione": 1, "catena": "max", "nome": "MAX", "province": ["ME"], "aggiornato": "2026-12-29", "negozi": [
+{"versione": 1, "catena": "max", "nome": "MAX", "province": ["ME"], "completo": true, "aggiornato": "2026-12-29", "negozi": [
 {"id": "node/2703924079", "nome": "Max ricambi", "nascosto": true},
 {"id": "node/7732192406", "nome": "Max Bici", "nascosto": true},
 {"id": "sito/max/https://promo.supermercatimax.it/punti-vendita/falcone-sicilia", "nome": "MAX", "indirizzo": "Via Sicilia 4, 98060 Falcone", "comune": "Falcone", "telefono": "0941 349167", "sito": "https://www.supermercatimax.it/punti-vendita/falcone-sicilia/", "orari": "Mo-Sa 08:00-13:00,16:30-20:00; Su off", "lat": 38.1174444, "lon": 15.0792275},
