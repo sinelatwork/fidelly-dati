@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "numero": 1,
+  "numero": 2,
   "catene": [
     {
       "id": "conad",
@@ -774,5 +774,22 @@
       "parole": ["conforama"],
       "pagina": "https://www.conforama.it"
     }
+  ],
+  "marche": [
+    {"id": "pandora", "nome": "Pandora", "parole": ["pandora"], "sito": "https://it.pandora.net/"},
+    {"id": "yamamay", "nome": "Yamamay", "parole": ["yamamay"], "sito": "https://www.yamamay.com/"},
+    {"id": "calzedonia", "nome": "Calzedonia", "parole": ["calzedonia"], "sito": "https://www.calzedonia.com/it/"},
+    {"id": "intimissimi", "nome": "Intimissimi", "parole": ["intimissimi"], "sito": "https://www.intimissimi.com/it/"},
+    {"id": "tezenis", "nome": "Tezenis", "parole": ["tezenis"], "sito": "https://www.tezenis.com/it/"},
+    {"id": "sephora", "nome": "Sephora", "parole": ["sephora"], "sito": "https://www.sephora.it/"},
+    {"id": "douglas", "nome": "Douglas", "parole": ["douglas"], "sito": "https://www.douglas.it/"},
+    {"id": "kiko", "nome": "Kiko", "parole": ["kiko", "kiko milano"], "sito": "https://www.kikocosmetics.com/it-it/"},
+    {"id": "bottegaverde", "nome": "Bottega Verde", "parole": ["bottega verde"], "sito": "https://www.bottegaverde.it/"},
+    {"id": "yvesrocher", "nome": "Yves Rocher", "parole": ["yves rocher"], "sito": "https://www.yves-rocher.it/"},
+    {"id": "hm", "nome": "H&M", "parole": ["h m"], "sito": "https://www2.hm.com/it_it/index.html"},
+    {"id": "zara", "nome": "Zara", "parole": ["zara"], "sito": "https://www.zara.com/it/"},
+    {"id": "deichmann", "nome": "Deichmann", "parole": ["deichmann"], "sito": "https://www.deichmann.com/it-it/"},
+    {"id": "feltrinelli", "nome": "Feltrinelli", "parole": ["feltrinelli"], "sito": "https://www.lafeltrinelli.it/"},
+    {"id": "mondadori", "nome": "Mondadori", "parole": ["mondadori"], "sito": "https://www.mondadoristore.it/"}
   ]
 }
