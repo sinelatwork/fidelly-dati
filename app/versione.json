@@ -1,24 +1,27 @@
 {
  "versione": 1,
  "app": {
-  "nome": "1.0.3",
-  "build": 4,
+  "nome": "1.0.4",
+  "build": 5,
   "novita": [
-   "Gli aggiornamenti ora si trovano in Informazioni"
+   "Orari delle feste, con un'icona e il giorno in rosso",
+   "Se manca l'orario, l'app dice di telefonare",
+   "Nella matita una freccia riporta un dato com'era prima",
+   "Volantini di altri 6 Conad della provincia di Messina"
   ],
   "apk": {
    "arm64-v8a": {
-    "link": "https://github.com/sinelatwork/fidelly-dati/releases/download/v1.0.3/fidelly-1.0.3-arm64-v8a.apk",
-    "byte": 36727370
+    "link": "https://github.com/sinelatwork/fidelly-dati/releases/download/v1.0.4/fidelly-1.0.4-arm64-v8a.apk",
+    "byte": 36728254
    },
    "armeabi-v7a": {
-    "link": "https://github.com/sinelatwork/fidelly-dati/releases/download/v1.0.3/fidelly-1.0.3-armeabi-v7a.apk",
-    "byte": 33268928
+    "link": "https://github.com/sinelatwork/fidelly-dati/releases/download/v1.0.4/fidelly-1.0.4-armeabi-v7a.apk",
+    "byte": 33286196
    }
   }
  },
  "catene": {
-  "numero": 2,
+  "numero": 3,
   "minimo": 1
  }
 }

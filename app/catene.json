@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "numero": 2,
+  "numero": 3,
   "catene": [
     {
       "id": "conad",
@@ -23,7 +23,13 @@
           {"link": "https://www.conad.it/ricerca-negozi/conad-contrada-malvicino-2-98071-capo-dorlando--007736", "nome": "Conad, Capo d'Orlando", "indirizzo": "Contrada Malvicino 2, 98071 Capo d'Orlando", "lat": 38.121803, "lon": 14.721795},
           {"link": "https://www.conad.it/ricerca-negozi/conad-via-benedetto-russo-snc-98070-torrenova--005438", "nome": "Conad, Torrenova", "indirizzo": "Via Benedetto Russo, 98070 Torrenova", "lat": 38.0945001, "lon": 14.679244},
           {"link": "https://www.conad.it/ricerca-negozi/conad-via-etna-1-98070-acquedolci--009132", "nome": "Conad, Acquedolci", "indirizzo": "Via Etna 1, 98070 Acquedolci", "lat": 38.056685, "lon": 14.573229},
-          {"link": "https://www.conad.it/ricerca-negozi/conad-city-via-buttitta-snc-98077-santo-stefano-di-camastra--007781", "nome": "Conad City, Santo Stefano di Camastra", "indirizzo": "Via Buttitta, 98077 Santo Stefano di Camastra", "lat": 38.014059, "lon": 14.348048}
+          {"link": "https://www.conad.it/ricerca-negozi/conad-city-via-buttitta-snc-98077-santo-stefano-di-camastra--007781", "nome": "Conad City, Santo Stefano di Camastra", "indirizzo": "Via Buttitta, 98077 Santo Stefano di Camastra", "lat": 38.014059, "lon": 14.348048},
+          {"link": "https://www.conad.it/ricerca-negozi/conad-city-viale-enrico-berlinguer-171-98030-gaggi--010532", "nome": "Conad City, Gaggi", "indirizzo": "Viale Enrico Berlinguer 171, 98030 Gaggi", "lat": 37.8564659, "lon": 15.222456},
+          {"link": "https://www.conad.it/ricerca-negozi/conad-contrada-barbazza-ss-185-6-98034-francavilla-di-sicilia--006245", "nome": "Conad, Francavilla di Sicilia", "indirizzo": "Contrada Barbazza, SS 185 6, 98034 Francavilla di Sicilia", "lat": 37.9003624, "lon": 15.1439947},
+          {"link": "https://www.conad.it/ricerca-negozi/conad-city-via-zappulla-53-98078-tortorici--008483", "nome": "Conad City, Tortorici", "indirizzo": "Via Zappulla 53, 98078 Tortorici", "lat": 38.032129, "lon": 14.822728},
+          {"link": "https://www.conad.it/ricerca-negozi/conad-city-via-barone-cupane-10-98070-capri-leone--009638", "nome": "Conad City, Capri Leone", "indirizzo": "Via Barone Cupane 10, 98070 Capri Leone", "lat": 38.110366, "lon": 14.709244},
+          {"link": "https://www.conad.it/ricerca-negozi/sapori-dintorni-conad-via-provinciale-snc-98055-lipari--009479", "nome": "Sapori & Dintorni Conad, Lipari", "indirizzo": "Via Provinciale, 98055 Lipari", "lat": 38.4138909, "lon": 14.9572897},
+          {"link": "https://www.conad.it/ricerca-negozi/margherita-conad-via-roma-161-98050-malfa--007677", "nome": "Margherita Conad, Malfa", "indirizzo": "Via Roma 161, 98050 Malfa", "lat": 38.577191, "lon": 14.835622}
         ],
         "volantini": "data-flyers=\"([^\"]*)\"",
         "campiVolantino": {
