@@ -1,18 +1,18 @@
 {
  "versione": 1,
  "app": {
-  "nome": "1.0.2",
-  "build": 3,
+  "nome": "1.0.3",
+  "build": 4,
   "novita": [
-   "Niente più notifica mentre stai già aggiornando"
+   "Gli aggiornamenti ora si trovano in Informazioni"
   ],
   "apk": {
    "arm64-v8a": {
-    "link": "https://github.com/sinelatwork/fidelly-dati/releases/download/v1.0.2/fidelly-1.0.2-arm64-v8a.apk",
+    "link": "https://github.com/sinelatwork/fidelly-dati/releases/download/v1.0.3/fidelly-1.0.3-arm64-v8a.apk",
     "byte": 36727370
    },
    "armeabi-v7a": {
-    "link": "https://github.com/sinelatwork/fidelly-dati/releases/download/v1.0.2/fidelly-1.0.2-armeabi-v7a.apk",
+    "link": "https://github.com/sinelatwork/fidelly-dati/releases/download/v1.0.3/fidelly-1.0.3-armeabi-v7a.apk",
     "byte": 33268928
    }
   }
