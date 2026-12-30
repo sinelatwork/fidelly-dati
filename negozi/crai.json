@@ -1,0 +1,4 @@
+{"versione": 1, "catena": "crai", "nome": "Crai", "province": ["ME"], "completo": false, "aggiornato": "2026-12-30", "negozi": [
+{"id": "sito/crai/https://crai.it/negozi-e-volantini/5946-crai-new-ptcf-srl-giancola", "nome": "Crai", "indirizzo": "Contrada Giancola, 98076 Sant'Agata di Militello", "comune": "Sant'Agata di Militello", "telefono": "0941 1835939", "sito": "https://crai.it/negozi-e-volantini/5946-crai-new-ptcf-srl-giancola", "lat": 38.076731, "lon": 14.644201},
+{"id": "sito/crai/https://crai.it/negozi-e-volantini/5947-crai-new-ptcf-srl-torrenova", "nome": "Crai", "indirizzo": "Via Zappulla 10, 98070 Torrenova", "comune": "Torrenova", "telefono": "0941 1902755", "sito": "https://crai.it/negozi-e-volantini/5947-crai-new-ptcf-srl-torrenova", "lat": 38.109088, "lon": 14.706137}
+]}

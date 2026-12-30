@@ -1,0 +1,5 @@
+{"versione": 1, "catena": "lidl", "nome": "Lidl", "province": ["ME"], "completo": false, "aggiornato": "2026-12-30", "negozi": [
+{"id": "pubblico/lidl/IT04514", "nome": "Lidl", "indirizzo": "Contrada Saia d'Agri, 98051 Barcellona Pozzo di Gotto", "comune": "Barcellona Pozzo di Gotto", "orari": "Mo-Su 08:00-21:30", "lat": 38.15216, "lon": 15.19062},
+{"id": "pubblico/lidl/IT04541", "nome": "Lidl", "indirizzo": "Strada Statale 114 km 4+400, 98145 Messina", "comune": "Messina", "orari": "Mo-Su 08:00-21:30", "lat": 38.15186, "lon": 15.53018},
+{"id": "pubblico/lidl/IT04536", "nome": "Lidl", "indirizzo": "Contrada Masseria, 98044 Milazzo", "comune": "Milazzo", "orari": "Mo-Su 08:00-21:30", "lat": 38.18542, "lon": 15.26931}
+]}

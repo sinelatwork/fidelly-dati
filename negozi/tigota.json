@@ -1,0 +1,4 @@
+{"versione": 1, "catena": "tigota", "nome": "Tigotà", "province": ["ME"], "completo": false, "aggiornato": "2026-12-30", "negozi": [
+{"id": "sito/tigota/https://www.tigota.it/negozi/29517", "nome": "Tigotà", "indirizzo": "Via Filicudi 3, 98051 Barcellona Pozzo di Gotto", "comune": "Barcellona Pozzo di Gotto", "sito": "https://www.tigota.it/negozi/29517", "orari": "Mo-Sa 08:30-20:30; Su 09:00-20:30", "lat": 38.150669, "lon": 15.189536},
+{"id": "sito/tigota/https://www.tigota.it/negozi/29223", "nome": "Tigotà", "indirizzo": "Via Adolfo Celi 121, 98125 Messina", "comune": "Messina", "sito": "https://www.tigota.it/negozi/29223", "orari": "Mo-Sa 08:30-20:00; Su 09:00-13:00,16:00-20:00", "lat": 38.155224, "lon": 15.532052}
+]}
