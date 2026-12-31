@@ -1,21 +1,21 @@
 {
  "versione": 1,
  "app": {
-  "nome": "1.0.4",
-  "build": 5,
+  "nome": "1.0.5",
+  "build": 6,
   "novita": [
-   "Orari delle feste, con un'icona e il giorno in rosso",
-   "Se manca l'orario, l'app dice di telefonare",
-   "Nella matita una freccia riporta un dato com'era prima",
-   "Volantini di altri 6 Conad della provincia di Messina"
+   "Se un negozio ha due nomi, si trova con tutti e due: Toys Planet è Giocheria",
+   "Lo stesso negozio non esce più due volte",
+   "I negozi chiusi non si vedono più",
+   "Le vie con i chilometri si leggono intere"
   ],
   "apk": {
    "arm64-v8a": {
-    "link": "https://github.com/sinelatwork/fidelly-dati/releases/download/v1.0.4/fidelly-1.0.4-arm64-v8a.apk",
+    "link": "https://github.com/sinelatwork/fidelly-dati/releases/download/v1.0.5/fidelly-1.0.5-arm64-v8a.apk",
     "byte": 36728254
    },
    "armeabi-v7a": {
-    "link": "https://github.com/sinelatwork/fidelly-dati/releases/download/v1.0.4/fidelly-1.0.4-armeabi-v7a.apk",
+    "link": "https://github.com/sinelatwork/fidelly-dati/releases/download/v1.0.5/fidelly-1.0.5-armeabi-v7a.apk",
     "byte": 33286196
    }
   }
